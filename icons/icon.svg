@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cognitio">
+  <rect width="512" height="512" fill="#f2eee7"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" fill="#faf8f4"/>
+  <rect x="56" y="56" width="400" height="400" rx="58" fill="none" stroke="#d8d2c7" stroke-width="3"/>
+  <!-- roots -->
+  <g fill="none" stroke="#76583d" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 318 Q201 360 131 438" stroke-width="9"/>
+    <path d="M256 318 Q231 380 196 455" stroke-width="7"/>
+    <path d="M256 318 Q281 380 318 455" stroke-width="7"/>
+    <path d="M256 318 Q311 360 384 438" stroke-width="9"/>
+    <path d="M256 318 Q248 400 238 462" stroke-width="6"/>
+    <path d="M256 318 Q266 400 278 462" stroke-width="6"/>
+    <path d="M176 400 Q126 415 96 430" stroke-width="4"/>
+    <path d="M341 400 Q391 415 421 430" stroke-width="4"/>
+  </g>
+  <!-- trunk -->
+  <path d="M234 318 C226 270 238 220 232 175 C244 140 258 128 258 128 C258 128 270 140 284 175 C278 220 290 270 278 318 Z" fill="#21382f"/>
+  <!-- branches -->
+  <g fill="none" stroke="#21382f" stroke-linecap="round">
+    <path d="M248 155 Q201 125 141 95" stroke-width="13"/>
+    <path d="M201 125 Q171 85 161 70" stroke-width="9"/>
+    <path d="M201 125 Q216 90 221 72" stroke-width="8"/>
+    <path d="M266 150 Q316 120 376 92" stroke-width="13"/>
+    <path d="M316 120 Q346 80 356 65" stroke-width="9"/>
+    <path d="M316 120 Q301 88 296 70" stroke-width="8"/>
+    <path d="M256 140 Q236 100 251 58" stroke-width="11"/>
+    <path d="M256 140 Q278 95 268 55" stroke-width="10"/>
+  </g>
+  <!-- canopy -->
+  <g fill="#21382f">
+    <circle cx="161" cy="72" r="44"/>
+    <circle cx="214" cy="48" r="50"/>
+    <circle cx="274" cy="42" r="52"/>
+    <circle cx="338" cy="68" r="46"/>
+    <circle cx="131" cy="108" r="38"/>
+    <circle cx="374" cy="102" r="38"/>
+    <circle cx="251" cy="78" r="42"/>
+    <circle cx="198" cy="98" r="36"/>
+    <circle cx="308" cy="92" r="36"/>
+    <circle cx="296" cy="55" r="30"/>
+    <circle cx="186" cy="55" r="28"/>
+  </g>
+  <g fill="#2f4d42">
+    <circle cx="226" cy="42" r="20"/>
+    <circle cx="284" cy="38" r="18"/>
+    <circle cx="168" cy="62" r="14"/>
+    <circle cx="351" cy="60" r="14"/>
+    <circle cx="256" cy="58" r="16"/>
+  </g>
+  <!-- fruit -->
+  <line x1="321" y1="112" x2="324" y2="102" stroke="#21382f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="328" cy="125" r="13" fill="#c9201a"/>
+  <circle cx="322" cy="120" r="4" fill="#e85a4f"/>
+</svg>
